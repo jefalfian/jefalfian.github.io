@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Situs Web Jef Alfian 🌐</title>
+    <style>
+        /* Gaya CSS sederhana */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 40px;
+            background-color: #e6f7ff;
+            color: #2c3e50;
+            text-align: center;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            max-width: 650px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #007bff;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        .hobby {
+            font-weight: bold;
+            color: #28a745;
+            padding: 2px 5px;
+            background-color: #e6ffe6;
+            border-radius: 4px;
+        }
+        .github-link {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .github-link:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Selamat Datang di Situs Web Jef Alfian! 👋</h1>
+        <p>Halo! Saya **Jeffri Alfian** (<span style="font-style: italic;">Jef Alfian</span>), dan ini adalah halaman web sederhana saya.</p>
+
+        <h2>Detail Singkat</h2>
+        <ul>
+            <li>**Usia:** 23 tahun</li>
+            <li>**Pekerjaan:** Mahasiswa yang sedang berkuliah</li>
+            <li>**Hobi Favorit:** <span class="hobby">Traveling 🌎</span></li>
+        </ul>
+
+        <p>Saya adalah seseorang yang antusias dalam belajar dan menjelajahi dunia. Senang Anda berkunjung!</p>
+
+        <p>Anda bisa melihat aktivitas dan proyek saya di GitHub:</p>
+        <a href="https://github.com/jef-alfian" class="github-link" target="_blank">
+            Kunjungi Profil GitHub @jef-alfian
+        </a>
+    </div>
+
+    <footer>
+        <p style="margin-top: 30px; font-size: 0.9em; color: #7f8c8d;">&copy; 2024 Jef Alfian. Dibuat dengan HTML.</p>
+    </footer>
+
+</body>
+</html>
